@@ -55,7 +55,7 @@ retorne la suma de sus elementos.
 */
 int sumaLista(List *L) {
    int suma = 0;
-   int *actual = first(L);
+   int actual = first(L);
    if(first(L) != NULL)
    {
       while(actual != NULL)
