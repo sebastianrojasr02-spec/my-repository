@@ -12,3 +12,20 @@ exercises.c:69:26: error: initialization of ‘int’ from ‘void *’ makes in
    69 |    int elemento_actual = first(L);
       |                          ^~~~~
 db6f7ba
+Thu Mar 19 07:29:02 PM UTC 2026: 
+ exercises.c | 12 +++++++++++-
+ 1 file changed, 11 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘eliminaElementos’:
+exercises.c:69:26: error: initialization of ‘int’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+   69 |    int elemento_actual = first(L);
+      |                          ^~~~~
+exercises.c:78:26: error: assignment to ‘int’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+   78 |          elemento_actual = next(L);
+      |                          ^
+exercises.c:79:32: error: ‘elemento’ undeclared (first use in this function)
+   79 |          if(elemento_actual == elemento)
+      |                                ^~~~~~~~
+exercises.c:79:32: note: each undeclared identifier is reported only once for each function it appears in
+dd46a1b

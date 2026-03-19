@@ -71,7 +71,17 @@ void eliminaElementos(List*L, int elem){
    {
       popCurrent(L);
    }
-
+   else
+   {
+      while(next(L) != NULL)
+      {
+         elemento_actual = next(L);
+         if(elemento_actual == elemento)
+         {
+            popCurrent(L);
+         }
+      }
+   }
 }
 
 /*
