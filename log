@@ -91,3 +91,26 @@ exercises.c:78:37: error: invalid use of incomplete typedef ‘List’
       |                                     ^
 cc1: all warnings being treated as errors
 918948e
+Thu Mar 19 07:38:17 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘eliminaElementos’:
+exercises.c:70:52: error: ‘limitador’ undeclared (first use in this function)
+   70 |    for(size_t current = 0; current < tamañoLista - limitador; current += 1)
+      |                                                    ^~~~~~~~~
+exercises.c:70:52: note: each undeclared identifier is reported only once for each function it appears in
+exercises.c:72:33: error: invalid use of undefined type ‘struct List’
+   72 |          if((current == 0) && (L[current] == elem))
+      |                                 ^
+exercises.c:72:32: error: invalid use of incomplete typedef ‘List’
+   72 |          if((current == 0) && (L[current] == elem))
+      |                                ^
+exercises.c:78:38: error: invalid use of undefined type ‘struct List’
+   78 |          else if((current != 0) && (L[current] == elem))
+      |                                      ^
+exercises.c:78:37: error: invalid use of incomplete typedef ‘List’
+   78 |          else if((current != 0) && (L[current] == elem))
+      |                                     ^
+86effcf

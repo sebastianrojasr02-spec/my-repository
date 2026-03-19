@@ -66,7 +66,7 @@ posiciona en el elemento anterior.
 
 void eliminaElementos(List*L, int elem)
 {
-   int tamañoLista = (int*)get_size(L);
+   int tamañoLista = get_size(L);
    for(size_t current = 0; current < tamañoLista - limitador; current += 1)
       {
          if((current == 0) && (L[current] == elem))
