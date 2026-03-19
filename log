@@ -133,3 +133,15 @@ exercises.c:79:37: error: invalid use of incomplete typedef ‘List’
    79 |          else if((current != 0) && (L[current] == elem))
       |                                     ^
 37b8914
+Thu Mar 19 07:43:30 PM UTC 2026: 
+ exercises.c | 16 +++++++---------
+ 1 file changed, 7 insertions(+), 9 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘eliminaElementos’:
+exercises.c:70:10: error: ‘primerElemento’ undeclared (first use in this function); did you mean ‘primer_Elemento’?
+   70 |    while(primerElemento != NULL)
+      |          ^~~~~~~~~~~~~~
+      |          primer_Elemento
+exercises.c:70:10: note: each undeclared identifier is reported only once for each function it appears in
+0b32772
