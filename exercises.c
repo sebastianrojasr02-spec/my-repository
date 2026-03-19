@@ -77,7 +77,7 @@ void eliminaElementos(List*L, int elem)
 
          else
          {
-            primerElemento = next(L);
+            primer_Elemento = next(L);
          }
       }
 }
