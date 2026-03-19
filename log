@@ -2,3 +2,13 @@ Thu Mar 12 07:14:08 PM UTC 2026:
  tests:  0|5
 total_score: 0/70
 ebefa18
+Thu Mar 19 07:25:38 PM UTC 2026: 
+ exercises.c | 6 ++++++
+ 1 file changed, 6 insertions(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘eliminaElementos’:
+exercises.c:69:26: error: initialization of ‘int’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+   69 |    int elemento_actual = first(L);
+      |                          ^~~~~
+db6f7ba
