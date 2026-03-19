@@ -64,24 +64,24 @@ Asume que popCurrent luego de eliminar un elemento se
 posiciona en el elemento anterior.
 */
 
-void eliminaElementos(List*L, int elem){
-
-   int elemento_actual = (int*)first(L);
-   if(elemento_actual == elem)
-   {
-      popCurrent(L);
-   }
-   else
-   {
-      while(next(L) != NULL)
+void eliminaElementos(List*L, int elem)
+{
+   int tamañoLista = (int*)get_size(L);
+   for(size_t current = 0; current < tamañoLista - limitador; current += 1)
       {
-         int elemento_actual = (int*)next(L);
-         if(elemento_actual == elemento)
+         if((current == 0) && (L[current] == elem))
          {
             popCurrent(L);
+            current += 1;
+            limitador += 1;
+         }
+         else if((current != 0) && (L[current] == elem))
+         {
+            popCurrent(L);
+            limitador += 1;
          }
       }
-   }
+   
 }
 
 /*
