@@ -43,6 +43,8 @@ Al finalizar retorna la lista creada.
 
 List* crea_lista() {
    List* L = create_list();
+   
+   
    return L;
 }
 
@@ -52,7 +54,17 @@ Crea una función que reciba una lista de enteros (int*) y
 retorne la suma de sus elementos.
 */
 int sumaLista(List *L) {
-   return 0;
+   int suma = 0;
+   int *actual = first(L);
+   if(first(L) != NULL)
+   {
+      while(actual != NULL)
+      {
+         suma += actual;
+         *actual = next(L);
+      }
+   }
+   return suma;
 }
 
 /*
