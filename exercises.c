@@ -67,19 +67,19 @@ posiciona en el elemento anterior.
 void eliminaElementos(List*L, int elem)
 {
    int *elementoActual = first(L);
-   while(elementoActual != NULL)
+   while(*elementoActual != NULL)
+   {
+      if(elementoActual == elem)
       {
-         if(elementoActual == elem)
-         {
-            popCurrent(L);
-            elementoActual = next(L);
-         }
-
-         else
-         {
-            elementoActual = next(L);
-         }
+         popCurrent(L);
+         elementoActual = next(L);
       }
+
+      else
+      {
+         elementoActual = next(L);
+      }
+   }
 }
 
 /*
