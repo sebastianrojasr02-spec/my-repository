@@ -58,10 +58,10 @@ int sumaLista(List *L) {
    int actual = first(L);
    if(first(L) != NULL)
    {
-      while(actual != NULL)
+      while(*actual != NULL)
       {
-         suma += actual;
-         *actual = next(L);
+         suma += *actual;
+         actual = next(L);
       }
    }
    return suma;
