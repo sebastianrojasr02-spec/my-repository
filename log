@@ -114,3 +114,22 @@ exercises.c:78:37: error: invalid use of incomplete typedef ‘List’
    78 |          else if((current != 0) && (L[current] == elem))
       |                                     ^
 86effcf
+Thu Mar 19 07:40:01 PM UTC 2026: 
+ exercises.c | 1 +
+ 1 file changed, 1 insertion(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘eliminaElementos’:
+exercises.c:73:33: error: invalid use of undefined type ‘struct List’
+   73 |          if((current == 0) && (L[current] == elem))
+      |                                 ^
+exercises.c:73:32: error: invalid use of incomplete typedef ‘List’
+   73 |          if((current == 0) && (L[current] == elem))
+      |                                ^
+exercises.c:79:38: error: invalid use of undefined type ‘struct List’
+   79 |          else if((current != 0) && (L[current] == elem))
+      |                                      ^
+exercises.c:79:37: error: invalid use of incomplete typedef ‘List’
+   79 |          else if((current != 0) && (L[current] == elem))
+      |                                     ^
+37b8914
