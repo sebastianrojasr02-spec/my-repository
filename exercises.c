@@ -57,9 +57,9 @@ int sumaLista(List *L) {
    int suma = 0;
    int tamañoLista = get_size(L);
 
-   for(size_t i = 0; i < tamañoLista; i += 1)
+   for(first(L); get_current(L) != NULL ; next(L))
    {
-       suma += L[i];  
+       suma += *(int*)get_current(L);  
    }
    return suma;
 }
