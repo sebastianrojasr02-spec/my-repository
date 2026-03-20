@@ -55,14 +55,11 @@ retorne la suma de sus elementos.
 */
 int sumaLista(List *L) {
    int suma = 0;
-   int actual = first(L);
-   if(first(L) != NULL)
+   int tamañoLista = get_size(L);
+
+   for(size_t i = 0; i < tamañoLista; i += 1)
    {
-      while(*actual != NULL)
-      {
-         suma += *actual;
-         actual = next(L);
-      }
+       suma += L[i];  
    }
    return suma;
 }
