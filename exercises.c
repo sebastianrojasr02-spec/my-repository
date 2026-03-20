@@ -114,7 +114,6 @@ void copia_pila(Stack* P1, Stack* P2)
       void* elem = popFront(aux_stack);
       pushFront(P1, elem);
       pushFront(P2, elem);
-      }
    }
 }
 
