@@ -335,3 +335,14 @@ exercises.c:61:17: error: cast to pointer from integer of different size [-Werro
       |                 ^
 cc1: all warnings being treated as errors
 68ca273
+Fri Mar 20 03:16:11 PM UTC 2026: 
+ exercises.c | 10 +++++++---
+ 1 file changed, 7 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘sumaLista’:
+exercises.c:61:10: error: ‘elem’ undeclared (first use in this function)
+   61 |    while(elem != NULL)
+      |          ^~~~
+exercises.c:61:10: note: each undeclared identifier is reported only once for each function it appears in
+aade918

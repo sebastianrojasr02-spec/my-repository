@@ -53,13 +53,17 @@ Ejercicio 2.
 Crea una función que reciba una lista de enteros (int*) y 
 retorne la suma de sus elementos.
 */
-int sumaLista(List *L) {
+int sumaLista(List *L) 
+{
    int suma = 0;
+   void *elemento = first(L);
 
-   for(first(L); get_Current(L) != NULL ; next(L))
+   while(elem != NULL)
    {
-       suma += *(int*)get_current(L);  
+      suma += *(int*)elemento;
+      elemento = next(L);
    }
+   
    return suma;
 }
 
