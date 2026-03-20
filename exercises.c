@@ -129,23 +129,30 @@ paraéntesis balanceados. Retorna 1 si están balanceados,
 
 int parentesisBalanceados(char *cadena)
 {
-   Stack* aux_stack = create_stack();
+    Stack* aux_stack = create_stack();
 
-   for(size_t i = 0; cadena[i] != '\0'; i += 1)
-   {
-      push(aux_stack, &cadena[i]);
-   }
+    for(size_t i = 0; cadena[i] != '\0'; i++)
+    {
+        char c = cadena[i];
+       
+        if (c == '(' || c == '[' || c == '{')
+        {
+            push(aux_stack, &cadena[i]);
+        }
+        else if (c == ')' || c == ']' || c == '}')
+        {
+            if (top(aux_stack) == NULL) return 1;
 
-   for(size_t i = 0; cadena[i] != '\0'; i += 1)
-   {
-      if(*(char*)top(aux_stack) != cadena[i]) return 1;
+            char t = *(char*)top(aux_stack);
 
-      else
-      {
-         pop(aux_stack);
-      }
-   }
-   
-   return 0;
+            if ((c == ')' && t != '(') ||
+                (c == ']' && t != '[') ||
+                (c == '}' && t != '{'))
+                return 1;
+
+            pop(aux_stack);
+        }
+    }
+    return 0;
 }
 
