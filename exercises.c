@@ -55,9 +55,8 @@ retorne la suma de sus elementos.
 */
 int sumaLista(List *L) {
    int suma = 0;
-   int tamañoLista = get_size(L);
 
-   for(first(L); get_current(L) != NULL ; next(L))
+   for(first(L); get_Current(L) != NULL ; next(L))
    {
        suma += *(int*)get_current(L);  
    }

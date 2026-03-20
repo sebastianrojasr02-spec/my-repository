@@ -315,3 +315,23 @@ exercises.c:58:8: error: unused variable ‘tamañoLista’ [-Werror=unused-vari
       |        ^~~~~~~~~~~
 cc1: all warnings being treated as errors
 4fbf797
+Fri Mar 20 03:09:01 PM UTC 2026: 
+ exercises.c | 3 +--
+ 1 file changed, 1 insertion(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘sumaLista’:
+exercises.c:59:18: error: implicit declaration of function ‘get_Current’ [-Wimplicit-function-declaration]
+   59 |    for(first(L); get_Current(L) != NULL ; next(L))
+      |                  ^~~~~~~~~~~
+exercises.c:59:33: error: comparison between pointer and integer [-Werror]
+   59 |    for(first(L); get_Current(L) != NULL ; next(L))
+      |                                 ^~
+exercises.c:61:23: error: implicit declaration of function ‘get_current’ [-Wimplicit-function-declaration]
+   61 |        suma += *(int*)get_current(L);
+      |                       ^~~~~~~~~~~
+exercises.c:61:17: error: cast to pointer from integer of different size [-Werror=int-to-pointer-cast]
+   61 |        suma += *(int*)get_current(L);
+      |                 ^
+cc1: all warnings being treated as errors
+68ca273
