@@ -127,7 +127,25 @@ paraéntesis balanceados. Retorna 1 si están balanceados,
 0 en caso contrario.
 */
 
-int parentesisBalanceados(char *cadena) {
+int parentesisBalanceados(char *cadena)
+{
+   Stack* aux_stack = create_stack();
+
+   for(size_t i = 0; cadena[i] != '\0'; i += 1)
+   {
+      push(aux_stack, &cadena[i]);
+   }
+
+   for(size_t i = 0; cadena[i] != '\0'; i += 1)
+   {
+      if(top(aux_stack) != cadena[i]) return 1;
+
+      else
+      {
+         pop(aux_stack);
+      }
+   }
+   
    return 0;
 }
 
