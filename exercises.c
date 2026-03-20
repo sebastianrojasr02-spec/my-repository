@@ -101,11 +101,21 @@ El orden de ambas pilas se debe mantener.
 Puedes usar una pila auxiliar.
 */
 
+
 void copia_pila(Stack* P1, Stack* P2)
 {
-   Stack* auxliary_stack =
-   
-   
+   Stack* aux_stack = create_list();
+   while (get_size(P1) > 0)
+   {
+      pushFront(aux_stack, popFront(P1));
+   }
+   while (get_size(aux_stack) > 0)
+   {
+      void* elem = popFront(aux_stack);
+      pushFront(P1, elem);
+      pushFront(P2, elem);
+      }
+   }
 }
 
 /*

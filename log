@@ -572,3 +572,12 @@ arraylist.c:37:6: error: ‘pushFront’ defined but not used [-Werror=unused-fu
       |      ^~~~~~~~~
 cc1: all warnings being treated as errors
 31853bb
+Fri Mar 20 07:53:38 PM UTC 2026: 
+ exercises.c | 16 +++++++++++++---
+ 1 file changed, 13 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c:119:1: error: expected identifier or ‘(’ before ‘}’ token
+  119 | }
+      | ^
+c931087
