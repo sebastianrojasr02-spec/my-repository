@@ -58,7 +58,7 @@ int sumaLista(List *L)
    int suma = 0;
    void *elemento = first(L);
 
-   while(elem != NULL)
+   while(elemento != NULL)
    {
       suma += *(int*)elemento;
       elemento = next(L);
