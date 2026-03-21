@@ -152,10 +152,7 @@ int parentesisBalanceados(char *cadena)
 
             char t = *(char*)top(stack);
 
-            if ((c == ')' && t != '(') ||
-                (c == ']' && t != '[') ||
-                (c == '}' && t != '{'))
-                return 0;
+            if ((c == ')' && t != '(') || (c == ']' && t != '[') || (c == '}' && t != '{')) return 0;
 
             pop(stack);
         }
