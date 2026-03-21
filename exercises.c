@@ -49,7 +49,7 @@ List* crea_lista() {
    {
       int* valor = (int*)malloc(sizeof(int));
       *valor = i + 1;
-      push_back(L, valor);
+      push_Back(L, valor);
    }
    
    return L;

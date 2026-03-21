@@ -645,3 +645,14 @@ exercises.c:52:7: error: implicit declaration of function ‘push_back’; did y
       |       ^~~~~~~~~
       |       pushBack
 53b875e
+Sat Mar 21 02:32:31 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘crea_lista’:
+exercises.c:52:7: error: implicit declaration of function ‘push_Back’; did you mean ‘pushBack’? [-Wimplicit-function-declaration]
+   52 |       push_Back(L, valor);
+      |       ^~~~~~~~~
+      |       pushBack
+1f2df6a
