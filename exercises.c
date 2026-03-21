@@ -43,7 +43,14 @@ Al finalizar retorna la lista creada.
 
 List* crea_lista() {
    List* L = create_list();
-   
+
+
+   for(size_t i = 0; i < 10; i += 1)
+   {
+      int* valor = (int*)malloc(sizeof(int));
+      *valor = i + 1;
+      push_back(L, valor);
+   }
    
    return L;
 }
